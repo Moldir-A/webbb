@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../public"
+		},
+		{
+			"path": "../lib"
+		},
+		{
+			"path": "../docs"
+		},
+		{
+			"path": "../data"
+		}
+	]
+}
