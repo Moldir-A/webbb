@@ -1,0 +1,71 @@
+<%- include('../partials/header') %>
+
+<h1>Watchlist</h1>
+
+<form class="card filters" method="GET" action="/shows">
+  <div>
+    <label for="q">Search</label>
+    <input id="q" name="q" type="search" maxlength="100" value="<%= filters.q || '' %>" placeholder="Title or note">
+  </div>
+
+  <div>
+    <label for="status">Status</label>
+    <select id="status" name="status">
+      <option value="">All</option>
+      <% for (const status of options.STATUSES) { %>
+        <option value="<%= status %>" <%= filters.status === status ? 'selected' : '' %>><%= status %></option>
+      <% } %>
+    </select>
+  </div>
+
+  <div>
+    <label for="sort">Sort by</label>
+    <select id="sort" name="sort">
+      <% for (const field of options.SORT_FIELDS) { %>
+        <option value="<%= field %>" <%= filters.sort === field ? 'selected' : '' %>><%= field %></option>
+      <% } %>
+    </select>
+  </div>
+
+  <div>
+    <label for="order">Order</label>
+    <select id="order" name="order">
+      <option value="asc" <%= filters.order === 'asc' ? 'selected' : '' %>>ascending</option>
+      <option value="desc" <%= filters.order === 'desc' ? 'selected' : '' %>>descending</option>
+    </select>
+  </div>
+
+  <div class="filter-buttons">
+    <button class="btn" type="submit">Apply</button>
+    <a class="btn btn-light" href="/shows">Reset</a>
+  </div>
+</form>
+
+<p><%= total %> show(s) found. <a class="btn" href="/shows/new">Add show</a></p>
+
+<% if (shows.length === 0) { %>
+  <p>No shows match the search.</p>
+<% } else { %>
+  <div class="grid">
+    <% for (const show of shows) { %>
+      <article class="card show-card">
+        <h2><a href="/shows/<%= show.id %>"><%= show.title %></a></h2>
+        <p><%= show.type %> · <%= show.year %></p>
+        <p><%= show.genres.join(', ') %></p>
+        <p>
+          <span class="badge status-<%= show.status %>"><%= show.status %></span>
+          <%= show.rating ? 'Rating ' + show.rating + '/10' : 'No rating' %>
+        </p>
+      </article>
+    <% } %>
+  </div>
+<% } %>
+
+<!-- Pagination -->
+<nav class="pagination" aria-label="Pages">
+  <% if (prevLink) { %><a class="btn btn-light" href="<%= prevLink %>">Previous</a><% } %>
+  <span>Page <%= page %> of <%= pages %></span>
+  <% if (nextLink) { %><a class="btn btn-light" href="<%= nextLink %>">Next</a><% } %>
+</nav>
+
+<%- include('../partials/footer') %>

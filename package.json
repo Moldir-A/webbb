@@ -1,0 +1,23 @@
+{
+  "name": "wt2-7-amanbek",
+  "version": "1.0.0",
+  "description": "WT2 A2, variant 7 (Movie and TV Watchlist): Express 5 + EJS watchlist with MVC structure",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}

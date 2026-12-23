@@ -1,0 +1,36 @@
+<%- include('partials/header') %>
+
+<h1>Binge-time calculator</h1>
+<p>How long will it take to watch a series?</p>
+
+<form class="card" method="GET" action="/calculator">
+  <label for="episodes">Number of episodes</label>
+  <input id="episodes" name="episodes" type="number" required min="1" max="5000" step="1" value="<%= values.episodes || '' %>">
+  <p class="error"><%= errors.episodes || '' %></p>
+
+  <label for="episodeLength">Episode length (minutes)</label>
+  <input id="episodeLength" name="episodeLength" type="number" required min="1" max="600" step="1" value="<%= values.episodeLength || '' %>">
+  <p class="error"><%= errors.episodeLength || '' %></p>
+
+  <label for="hoursPerDay">Hours per day available</label>
+  <input id="hoursPerDay" name="hoursPerDay" type="number" required min="0.5" max="24" step="0.5" value="<%= values.hoursPerDay || '' %>">
+  <p class="error"><%= errors.hoursPerDay || '' %></p>
+
+  <label for="startDate">Start date</label>
+  <input id="startDate" name="startDate" type="date" required min="2000-01-01" max="2100-12-31" value="<%= values.startDate || '' %>">
+  <p class="error"><%= errors.startDate || '' %></p>
+
+  <button type="submit" class="btn">Calculate</button>
+</form>
+
+<% if (result) { %>
+  <div class="card">
+    <h2>Result</h2>
+    <p>Total watch time: <b><%= result.totalWatchTime %></b> (h:min)</p>
+    <p>Days needed: <b><%= result.daysNeeded %></b></p>
+    <p>Finish date: <b><%= result.finishDate %></b></p>
+    <p>Category: <span class="badge category-<%= result.category.replace(' ', '-') %>"><%= result.category %></span></p>
+  </div>
+<% } %>
+
+<%- include('partials/footer') %>

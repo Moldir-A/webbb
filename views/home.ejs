@@ -1,0 +1,26 @@
+<%- include('partials/header') %>
+
+<h1>Movie and TV Watchlist</h1>
+<div class="card">
+  <p>
+    A small watchlist for movies and series. You can add a show with its type, year, genres,
+    status (plan, watching, done, dropped) and your rating, then search, filter and sort the list.
+  </p>
+  <p>
+    The binge-time calculator from A1 is here too: it shows how long it takes to watch a series.
+  </p>
+</div>
+
+<p>
+  <a class="btn" href="/shows">Open the watchlist</a>
+  <a class="btn" href="/shows/new">Add a show</a>
+  <a class="btn btn-light" href="/calculator">Binge-time calculator</a>
+</p>
+
+<h2>JSON API</h2>
+<ul>
+  <li><a href="/api/shows">/api/shows</a> (supports q, status, sort, order)</li>
+  <li><a href="/api/calculate?episodes=62&episodeLength=47&hoursPerDay=3&startDate=2026-09-12">/api/calculate</a></li>
+</ul>
+
+<%- include('partials/footer') %>

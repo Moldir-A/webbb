@@ -1,0 +1,65 @@
+<%- include('../partials/header') %>
+<%
+  // always an array
+  const chosenGenres = [].concat(values.genres || []);
+%>
+
+<h1><%= title %></h1>
+
+<% if (Object.keys(errors).length > 0) { %>
+  <p class="flash flash-error">Please fix the fields marked below.</p>
+<% } %>
+
+<!-- same limits as the schema -->
+<form class="card" method="POST" action="<%= action %>">
+  <label for="title">Title</label>
+  <input id="title" name="title" type="text" required minlength="1" maxlength="200" value="<%= values.title || '' %>">
+  <p class="error"><%= errors.title || '' %></p>
+
+  <label for="type">Type</label>
+  <select id="type" name="type" required>
+    <option value="">Choose…</option>
+    <% for (const type of options.TYPES) { %>
+      <option value="<%= type %>" <%= values.type === type ? 'selected' : '' %>><%= type %></option>
+    <% } %>
+  </select>
+  <p class="error"><%= errors.type || '' %></p>
+
+  <label for="year">Year</label>
+  <input id="year" name="year" type="number" required min="1888" max="2100" step="1" value="<%= values.year || '' %>">
+  <p class="error"><%= errors.year || '' %></p>
+
+  <fieldset>
+    <legend>Genres (at least one)</legend>
+    <div class="checkboxes">
+      <% for (const genre of options.GENRES) { %>
+        <label class="checkbox">
+          <input type="checkbox" name="genres" value="<%= genre %>" <%= chosenGenres.includes(genre) ? 'checked' : '' %>>
+          <%= genre %>
+        </label>
+      <% } %>
+    </div>
+  </fieldset>
+  <p class="error"><%= errors.genres || '' %></p>
+
+  <label for="status">Status</label>
+  <select id="status" name="status" required>
+    <% for (const status of options.STATUSES) { %>
+      <option value="<%= status %>" <%= values.status === status ? 'selected' : '' %>><%= status %></option>
+    <% } %>
+  </select>
+  <p class="error"><%= errors.status || '' %></p>
+
+  <label for="rating">Rating 1–10 (optional)</label>
+  <input id="rating" name="rating" type="number" min="1" max="10" step="1" value="<%= values.rating || '' %>">
+  <p class="error"><%= errors.rating || '' %></p>
+
+  <label for="note">Note (optional)</label>
+  <textarea id="note" name="note" maxlength="300" rows="3"><%= values.note || '' %></textarea>
+  <p class="error"><%= errors.note || '' %></p>
+
+  <button class="btn" type="submit">Save</button>
+  <a class="btn btn-light" href="/shows">Cancel</a>
+</form>
+
+<%- include('../partials/footer') %>

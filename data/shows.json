@@ -1,0 +1,174 @@
+[
+  {
+    "id": "59030829-96c2-45ba-af57-dc3bc0686185",
+    "title": "Interstellar",
+    "type": "movie",
+    "year": 2014,
+    "genres": [
+      "Science-Fiction",
+      "Drama",
+      "Adventure"
+    ],
+    "status": "done",
+    "rating": 10,
+    "note": "Favourite movie of Amanbek Moldir (student ID 255555). The docking scene!",
+    "createdAt": "2026-12-10T09:15:00.000Z",
+    "updatedAt": "2026-12-10T09:15:00.000Z"
+  },
+  {
+    "id": "d2ee3435-2891-4a3c-8255-a424a9bc20c7",
+    "title": "Breaking Bad",
+    "type": "series",
+    "year": 2008,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "status": "done",
+    "rating": 10,
+    "note": "5 seasons, 62 episodes. Watched with my brother.",
+    "createdAt": "2026-12-10T09:20:00.000Z",
+    "updatedAt": "2026-12-10T09:20:00.000Z"
+  },
+  {
+    "id": "e36db0af-9d54-452b-bf98-89917bd95b4f",
+    "title": "The Office",
+    "type": "series",
+    "year": 2005,
+    "genres": [
+      "Comedy"
+    ],
+    "status": "watching",
+    "rating": 8,
+    "note": "Season 4 now, one episode before sleep.",
+    "createdAt": "2026-12-11T18:02:00.000Z",
+    "updatedAt": "2026-12-11T18:02:00.000Z"
+  },
+  {
+    "id": "967ea7a8-b652-46e5-a5dc-4aed70a2170a",
+    "title": "Dune: Part Two",
+    "type": "movie",
+    "year": 2024,
+    "genres": [
+      "Science-Fiction",
+      "Adventure"
+    ],
+    "status": "done",
+    "rating": 9,
+    "note": "Watched in IMAX at Keruen.",
+    "createdAt": "2026-12-11T18:30:00.000Z",
+    "updatedAt": "2026-12-11T18:30:00.000Z"
+  },
+  {
+    "id": "f7d4a7ae-05dd-435b-bcea-a8251a51acdd",
+    "title": "Arcane",
+    "type": "series",
+    "year": 2021,
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "status": "plan",
+    "rating": null,
+    "note": "Everyone in the group says it is great.",
+    "createdAt": "2026-12-12T10:00:00.000Z",
+    "updatedAt": "2026-12-12T10:00:00.000Z"
+  },
+  {
+    "id": "0d393746-9dbc-4e43-a5d2-f750939a263a",
+    "title": "Dark",
+    "type": "series",
+    "year": 2017,
+    "genres": [
+      "Mystery",
+      "Science-Fiction",
+      "Thriller"
+    ],
+    "status": "dropped",
+    "rating": 6,
+    "note": "Too many timelines, maybe later.",
+    "createdAt": "2026-12-12T12:45:00.000Z",
+    "updatedAt": "2026-12-12T12:45:00.000Z"
+  },
+  {
+    "id": "cdf35973-de2d-4614-839e-bef47528533d",
+    "title": "Spirited Away",
+    "type": "movie",
+    "year": 2001,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ],
+    "status": "done",
+    "rating": 9,
+    "note": "",
+    "createdAt": "2026-12-13T15:10:00.000Z",
+    "updatedAt": "2026-12-13T15:10:00.000Z"
+  },
+  {
+    "id": "7b7189bc-abf0-409a-8e95-e1a26b81e0cb",
+    "title": "Oppenheimer",
+    "type": "movie",
+    "year": 2023,
+    "genres": [
+      "History",
+      "Drama"
+    ],
+    "status": "plan",
+    "rating": null,
+    "note": "Three hours, need a free evening.",
+    "createdAt": "2026-12-14T20:00:00.000Z",
+    "updatedAt": "2026-12-14T20:00:00.000Z"
+  },
+  {
+    "id": "51973cb8-5a58-48cc-bf7f-3cae4ab8c14b",
+    "title": "Stranger Things",
+    "type": "series",
+    "year": 2016,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science-Fiction"
+    ],
+    "status": "watching",
+    "rating": 7,
+    "note": "Season 2.",
+    "createdAt": "2026-12-15T19:40:00.000Z",
+    "updatedAt": "2026-12-15T19:40:00.000Z"
+  },
+  {
+    "id": "28896e92-b09e-4c5d-82ff-36390881e5a1",
+    "title": "Parasite",
+    "type": "movie",
+    "year": 2019,
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Comedy"
+    ],
+    "status": "plan",
+    "rating": null,
+    "note": "Recommended by the WT2 teacher.",
+    "createdAt": "2026-12-16T11:25:00.000Z",
+    "updatedAt": "2026-12-16T11:25:00.000Z"
+  },
+  {
+    "id": "1a8241be-495a-4012-befc-d91d405bf42e",
+    "title": "outer banks",
+    "type": "series",
+    "year": 2019,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "status": "watching",
+    "rating": 10,
+    "note": "cool",
+    "createdAt": "2026-12-23T09:45:42.999Z",
+    "updatedAt": "2026-12-23T09:45:42.999Z"
+  }
+]

@@ -1,0 +1,21 @@
+<%- include('partials/header') %>
+
+<h1>Error <%= status %></h1>
+<div class="card">
+  <p><%= message %></p>
+
+  <% if (details) { %>
+    <ul class="error-list">
+      <% for (const field of Object.keys(details)) { %>
+        <li><b><%= field %></b>: <%= details[field] %></li>
+      <% } %>
+    </ul>
+  <% } %>
+</div>
+
+<p>
+  <a class="btn" href="/shows">Back to the watchlist</a>
+  <a class="btn btn-light" href="/">Home</a>
+</p>
+
+<%- include('partials/footer') %>

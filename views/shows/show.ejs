@@ -1,0 +1,28 @@
+<%- include('../partials/header') %>
+
+<h1><%= show.title %></h1>
+
+<div class="card">
+  <dl class="details">
+    <dt>Type</dt><dd><%= show.type %></dd>
+    <dt>Year</dt><dd><%= show.year %></dd>
+    <dt>Genres</dt><dd><%= show.genres.join(', ') %></dd>
+    <dt>Status</dt><dd><span class="badge status-<%= show.status %>"><%= show.status %></span></dd>
+    <dt>Rating</dt><dd><%= show.rating ? show.rating + ' / 10' : 'not rated' %></dd>
+    <dt>Note</dt><dd><%= show.note || '-' %></dd>
+    <dt>Added</dt><dd><%= show.createdAt.slice(0, 10) %></dd>
+    <dt>Updated</dt><dd><%= show.updatedAt.slice(0, 10) %></dd>
+  </dl>
+</div>
+
+<div class="actions">
+  <a class="btn" href="/shows/<%= show.id %>/edit">Edit</a>
+
+    <form method="POST" action="/shows/<%= show.id %>/delete" data-confirm="Delete this show?">
+    <button class="btn btn-danger" type="submit">Delete</button>
+  </form>
+
+  <a class="btn btn-light" href="/shows">Back to the list</a>
+</div>
+
+<%- include('../partials/footer') %>
